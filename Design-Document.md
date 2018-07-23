@@ -33,7 +33,8 @@ ChallengeViewController: people can rate on a scale of 1-10 on how well the othe
 # Weekly Milestone
 ## Week 4 - Usable Build
 [List of tasks needed to be complete before you can start user testing]
-Monday
+
+Monday:
 - get idea/everything approved by TA
 - Complete the initial page/organize Xcode project
 
