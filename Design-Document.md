@@ -1,4 +1,4 @@
-# My App Name: TO BE DETERMINED
+# My App Name: Chorify
 [1-2 sentence description of the app]
 This app makes it easier and more fun for roommates, groups, or friends to randomly assign chores/task to different people. With this app, roommates or families can finish chores on time and efficiently, while passing various challenges for prizes. 
 
